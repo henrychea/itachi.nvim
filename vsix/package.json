@@ -1,0 +1,38 @@
+{
+  "name": "itachi-theme",
+  "displayName": "Itachi Theme",
+  "publisher": "monkedevlife",
+  "version": "1.0.0",
+  "description": "Dark VS Code theme inspired by Itachi Uchiha.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/monkedevlife/itachi.nvim.git"
+  },
+  "homepage": "https://github.com/monkedevlife/itachi.nvim",
+  "bugs": {
+    "url": "https://github.com/monkedevlife/itachi.nvim/issues"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark-theme",
+    "itachi",
+    "naruto",
+    "colors"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Itachi Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/itachi-dark-color-theme.json"
+      }
+    ]
+  }
+}

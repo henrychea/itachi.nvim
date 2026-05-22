@@ -85,6 +85,13 @@ Generated extras include: Kitty, Alacritty, WezTerm, tmux, fzf, Ghostty, iTerm2,
 Xresources, Fish, btop, lazygit, delta, eza, foot, gitui, PrismJS, Discord,
 Slack, Yazi, Helix, Vim, and 20+ more.
 
+## VS Code
+
+The installable VS Code theme extension lives in `vsix/`.
+
+Run `./scripts/build` to regenerate the package assets, then follow
+`vsix/README.md` to package and install the `.vsix`.
+
 ## Palette
 
 Generate palette docs with:
