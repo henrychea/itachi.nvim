@@ -1,0 +1,12 @@
+local M = {}
+
+M.url = "https://github.com/akinsho/bufferline.nvim"
+
+---@type itachi.HighlightsFn
+function M.get(c, opts)
+  return {
+    BufferLineIndicatorSelected = { fg = c.git.change },
+  }
+end
+
+return M

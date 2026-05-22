@@ -1,0 +1,14 @@
+local M = {}
+
+M.url = "https://github.com/folke/trouble.nvim"
+
+---@type itachi.HighlightsFn
+function M.get(c, opts)
+  return {
+    TroubleText   = { fg = c.fg_dark },
+    TroubleCount  = { fg = c.magenta, bg = c.fg_gutter },
+    TroubleNormal = { fg = c.fg, bg = c.bg_sidebar },
+  }
+end
+
+return M

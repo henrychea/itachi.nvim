@@ -1,0 +1,36 @@
+style:
+  name: itachi_dark
+  body:
+    fgColor: '#D9D2CB'
+    bgColor: '#07080B'
+    secondaryTextColor: '#ACA09A'
+    tertiaryTextColor: '#ACA09A'
+    borderColor: '#5A5F6B'
+  stat_table:
+    keyFgColor: '#C08A62'
+    valueFgColor: '#D9D2CB'
+    logoColor: '#C08A62'
+  proc_table:
+    fgColor: '#6B5654'
+    fgWarning: '#C08A62'
+    fgPending: '#5A5F6B'
+    fgCompleted: '#7B655A'
+    fgError: '#D9364E'
+    headerFgColor: '#D9D2CB'
+  help:
+    fgColor: '#8B5B54'
+    keyColor: '#D9D2CB'
+    hlColor: '#7B655A'
+    categoryFgColor: '#664A46'
+  dialog:
+    fgColor: '#8B5B54'
+    bgColor: '#050608'
+    contrastBgColor: '#0A0B0F'
+    attentionBgColor: '#D9364E'
+    buttonFgColor: '#050608'
+    buttonBgColor: '#171A22'
+    buttonFocusFgColor: '#050608'
+    buttonFocusBgColor: '#6B5654'
+    labelFgColor: '#C08A62'
+    fieldFgColor: '#050608'
+    fieldBgColor: '#261A1A'

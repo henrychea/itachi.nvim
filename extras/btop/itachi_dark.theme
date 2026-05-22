@@ -1,0 +1,73 @@
+# Theme: itachi_dark
+# By: itachi.nvim
+
+theme[main_bg]="#0A0B0F"
+theme[main_fg]="#D9D2CB"
+
+# Title color for boxes
+theme[title]="#D9D2CB"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#C85A3B"
+
+# Selected item in processes box
+theme[selected_bg]="#171A22"
+theme[selected_fg]="#A78472"
+
+# Misc colors for processes box including mini cpu graphs, details memory graph and details status text
+theme[proc_misc]="#A78472"
+
+# Cpu box outline color
+theme[cpu_box]="#7D2430"
+
+# Memory/disks box outline color
+theme[mem_box]="#7D2430"
+
+# Net up/down box outline color
+theme[net_box]="#7D2430"
+
+# Processes box outline color
+theme[proc_box]="#7D2430"
+
+# Box divider line and small boxes line color
+theme[div_line]="#7D2430"
+
+# Temperature graph colors
+theme[temp_start]="#7B655A"
+theme[temp_mid]="#C08A62"
+theme[temp_end]="#C1263D"
+
+# CPU graph colors
+theme[cpu_start]="#7B655A"
+theme[cpu_mid]="#C08A62"
+theme[cpu_end]="#C1263D"
+
+# Mem/Disk free meter
+theme[free_start]="#7B655A"
+theme[free_mid]="#C08A62"
+theme[free_end]="#C1263D"
+
+# Mem/Disk cached meter
+theme[cached_start]="#7B655A"
+theme[cached_mid]="#C08A62"
+theme[cached_end]="#C1263D"
+
+# Mem/Disk available meter
+theme[available_start]="#7B655A"
+theme[available_mid]="#C08A62"
+theme[available_end]="#C1263D"
+
+# Mem/Disk used meter
+theme[used_start]="#7B655A"
+theme[used_mid]="#C08A62"
+theme[used_end]="#C1263D"
+
+# Download graph colors
+theme[download_start]="#7B655A"
+theme[download_mid]="#C08A62"
+theme[download_end]="#C1263D"
+
+# Upload graph colors
+theme[upload_start]="#7B655A"
+theme[upload_mid]="#C08A62"
+theme[upload_end]="#C1263D"

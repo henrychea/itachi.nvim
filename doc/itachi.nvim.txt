@@ -1,0 +1,75 @@
+*itachi.nvim.txt*                                              itachi.nvim docs
+
+==============================================================================
+Table of Contents                               *itachi.nvim-table-of-contents*
+
+1. Itachi.nvim                                         |itachi.nvim-itachi.nvim|
+  - Features                                  |itachi.nvim-itachi.nvim-features|
+  - Requirements                          |itachi.nvim-itachi.nvim-requirements|
+  - Installation                          |itachi.nvim-itachi.nvim-installation|
+  - Usage                                        |itachi.nvim-itachi.nvim-usage|
+  - Configuration                        |itachi.nvim-itachi.nvim-configuration|
+
+==============================================================================
+1. Itachi.nvim                                         *itachi.nvim-itachi.nvim*
+
+Dark-only Neovim colorscheme inspired by Itachi Uchiha.
+
+FEATURES                                    *itachi.nvim-itachi.nvim-features*
+
+- Dark-only palette optimized for readability
+- Terminal colors and generated extras
+- Treesitter and LSP semantic token support
+- Lualine theme
+- Customizable via `setup()`
+
+REQUIREMENTS                            *itachi.nvim-itachi.nvim-requirements*
+
+- Neovim >= 0.8.0
+
+INSTALLATION                            *itachi.nvim-itachi.nvim-installation*
+
+>lua
+    {
+      "monkedevlife/itachi.nvim",
+      lazy = false,
+      priority = 1000,
+      opts = {},
+    }
+<
+
+USAGE                                          *itachi.nvim-itachi.nvim-usage*
+
+>lua
+    vim.cmd("colorscheme itachi")
+<
+
+CONFIGURATION                        *itachi.nvim-itachi.nvim-configuration*
+
+Set configuration **before** loading the colorscheme.
+
+>lua
+    require("itachi").setup({
+      transparent = false,
+      terminal_colors = true,
+      styles = {
+        comments = { italic = true },
+        keywords = { italic = true },
+        functions = {},
+        variables = {},
+        sidebars = "dark",
+        floats = "dark",
+      },
+      on_colors = function(colors)
+        -- override colors
+      end,
+      on_highlights = function(highlights, colors)
+        -- override highlights
+      end,
+    })
+<
+
+See `docs/palette.md` for the full approved color palette.
+Version `1.0.0` is the dark-only v1 release.
+
+vim:tw=78:ts=8:noet:ft=help:norl:

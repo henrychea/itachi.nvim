@@ -1,0 +1,19 @@
+# Neovim test artifacts
+.tests/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Reference clones
+.temp/
+
+# Lua language server
+lua-language-server/
+
+# Dependencies (if using lazy.nvim or packer)
+.lazy.lua

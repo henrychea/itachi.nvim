@@ -1,0 +1,38 @@
+# Itachi theme for Yazi
+
+[manager]
+cwd = { fg = "#6B5654" }
+hovered = { bg = "#171A22" }
+prefix = { fg = "#8B5B54" }
+find_keyword = { fg = "#C85A3B", bold = true }
+find_position = { fg = "#ACA09A" }
+marker_selected = { bg = "#2B1A15" }
+marker_copied = { bg = "#7B655A" }
+marker_cut = { bg = "#C1263D" }
+
+[filetype]
+normal = { fg = "#D9D2CB" }
+exec = { fg = "#7B655A" }
+link = { fg = "#6B5654" }
+
+[border]
+title = { fg = "#8B5B54" }
+
+[status]
+separator_style = { bg = "#07080B" }
+mode_normal = { bg = "#6B5654" }
+mode_select = { bg = "#82514B" }
+mode_unset = { bg = "#C1263D" }
+progress_label = { fg = "#D9D2CB" }
+progress_normal = { fg = "#6B5654" }
+
+[input]
+border = { fg = "#7D2430" }
+title = { fg = "#8B5B54" }
+value = { fg = "#D9D2CB" }
+selected = { bg = "#2B1A15" }
+
+[completion]
+border = { fg = "#7D2430" }
+active = { bg = "#171A22" }
+icon_folder = { fg = "#6B5654" }

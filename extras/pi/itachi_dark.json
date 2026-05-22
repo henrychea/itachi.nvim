@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/badlogic/pi-mono/main/packages/coding-agent/src/modes/interactive/theme/theme-schema.json",
+  "name": "Itachi Dark",
+  "colors": {
+    "accent": "#6B5654",
+    "border": "#7D2430",
+    "borderAccent": "#A78472",
+    "borderMuted": "#22252E",
+    "success": "#9A7B67",
+    "error": "#D9364E",
+    "warning": "#C85A3B",
+    "muted": "#ACA09A",
+    "dim": "#6B6672",
+    "text": "",
+    "thinkingText": "#6B6672",
+
+    "selectedBg": "#2B1A15",
+    "userMessageBg": "#07080B",
+    "userMessageText": "",
+    "customMessageBg": "#07080B",
+    "customMessageText": "",
+    "customMessageLabel": "#724640",
+    "toolPendingBg": "#171A22",
+    "toolSuccessBg": "#171A22",
+    "toolErrorBg": "#140d12",
+    "toolTitle": "",
+    "toolOutput": "#ACA09A",
+
+    "mdHeading": "#6B5654",
+    "mdLink": "#7B6157",
+    "mdLinkUrl": "#6B6672",
+    "mdCode": "#6B5654",
+    "mdCodeBlock": "#07080B",
+    "mdCodeBlockBorder": "#6B6672",
+    "mdQuote": "#6B6672",
+    "mdQuoteBorder": "#6B6672",
+    "mdHr": "#C85A3B",
+    "mdListBullet": "#C85A3B",
+
+    "toolDiffAdded": "#262222",
+    "toolDiffRemoved": "#2b0f16",
+    "toolDiffContext": "#261A1A",
+
+    "syntaxComment": "#6B6672",
+    "syntaxKeyword": "#724640",
+    "syntaxFunction": "#6B5654",
+    "syntaxVariable": "#D9D2CB",
+    "syntaxString": "#7B655A",
+    "syntaxNumber": "#C85A3B",
+    "syntaxType": "#8B5B54",
+    "syntaxOperator": "#664A46",
+    "syntaxPunctuation": "#664A46",
+
+    "thinkingOff": "#5A5F6B",
+    "thinkingMinimal": "#6B6672",
+    "thinkingLow": "#261A1A",
+    "thinkingMedium": "#6B5654",
+    "thinkingHigh": "#82514B",
+    "thinkingXhigh": "#724640",
+
+    "bashMode": "#C85A3B"
+  }
+}

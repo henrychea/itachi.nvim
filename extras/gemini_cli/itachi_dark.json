@@ -1,0 +1,40 @@
+{
+  "name": "Itachi Dark",
+  "type": "custom",
+  "text": {
+    "primary": "#D9D2CB",
+    "secondary": "#ACA09A",
+    "response": "#D9D2CB"
+  },
+  "background": {
+    "primary": "#0A0B0F",
+    "diff": {
+      "added": "#262222",
+      "removed": "#2b0f16"
+    }
+  },
+  "border": {
+    "default": "#171A22",
+    "focused": "#6B5654"
+  },
+  "ui": {
+    "comment": "#6B6672",
+    "symbol": "#ACA09A",
+    "gradient": ["#6B5654", "#82514B", "#A78472"]
+  },
+  "Background": "#0A0B0F",
+  "Foreground": "#D9D2CB",
+  "LightBlue": "#8B5B54",
+  "AccentBlue": "#82514B",
+  "AccentPurple": "#724640",
+  "AccentCyan": "#A78472",
+  "AccentGreen": "#C85A3B",
+  "AccentYellow": "#7B655A",
+  "AccentRed": "#C1263D",
+  "DiffAdded": "#262222",
+  "DiffRemoved": "#2b0f16",
+  "Comment": "#6B6672",
+  "Gray": "#ACA09A",
+  "DarkGray": "#07080B",
+  "GradientColors": ["#6B5654", "#82514B", "#A78472"]
+}

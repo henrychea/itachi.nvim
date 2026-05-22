@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+set -e
+
+./scripts/palette
+nvim -u tests/minit.lua -l lua/itachi/extra/init.lua
