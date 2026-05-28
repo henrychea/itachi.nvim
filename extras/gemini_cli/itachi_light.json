@@ -1,0 +1,40 @@
+{
+  "name": "Itachi Light",
+  "type": "custom",
+  "text": {
+    "primary": "#2A2420",
+    "secondary": "#6B5F58",
+    "response": "#2A2420"
+  },
+  "background": {
+    "primary": "#F5F0EB",
+    "diff": {
+      "added": "#ced3c3",
+      "removed": "#dabbbb"
+    }
+  },
+  "border": {
+    "default": "#E0D8D0",
+    "focused": "#5A6A7A"
+  },
+  "ui": {
+    "comment": "#9A9590",
+    "symbol": "#6B5F58",
+    "gradient": ["#5A6A7A", "#8A5A6A", "#6A8A8A"]
+  },
+  "Background": "#F5F0EB",
+  "Foreground": "#2A2420",
+  "LightBlue": "#6A7A8A",
+  "AccentBlue": "#8A5A6A",
+  "AccentPurple": "#7A5A6A",
+  "AccentCyan": "#6A8A8A",
+  "AccentGreen": "#C05030",
+  "AccentYellow": "#5A7A4A",
+  "AccentRed": "#B02035",
+  "DiffAdded": "#ced3c3",
+  "DiffRemoved": "#dabbbb",
+  "Comment": "#9A9590",
+  "Gray": "#6B5F58",
+  "DarkGray": "#EAE3DC",
+  "GradientColors": ["#5A6A7A", "#8A5A6A", "#6A8A8A"]
+}

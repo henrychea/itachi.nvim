@@ -125,6 +125,7 @@ end
 
 function M.cache.clear()
   uv.fs_unlink(M.cache.file("dark"))
+  uv.fs_unlink(M.cache.file("light"))
 end
 
 return M

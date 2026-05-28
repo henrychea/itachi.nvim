@@ -1,0 +1,25 @@
+# Add the following object to your Windows Terminal configuration
+# https://learn.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes#creating-your-own-color-scheme
+{
+    "background": "#F5F0EB",
+    "black": "#1A1512",
+    "blue": "#5A6A7A",
+    "brightBlack": "#A0A8B0",
+    "brightBlue": "#5A6A7A",
+    "brightCyan": "#6A8A8A",
+    "brightGreen": "#5A7A4A",
+    "brightPurple": "#7A5A6A",
+    "brightRed": "#B02035",
+    "brightWhite": "#2A2420",
+    "brightYellow": "#B08060",
+    "cursorColor": "#2A2420",
+    "cyan": "#6A8A8A",
+    "foreground": "#2A2420",
+    "green": "#5A7A4A",
+    "name": "Itachi Light",
+    "purple": "#8A5A6A",
+    "red": "#B02035",
+    "selectionBackground": "#F0E0D8",
+    "white": "#6B5F58",
+    "yellow": "#B08060"
+}

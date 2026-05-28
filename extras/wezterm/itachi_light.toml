@@ -1,0 +1,44 @@
+[colors]
+foreground = "#2A2420"
+background = "#F5F0EB"
+cursor_bg = "#2A2420"
+cursor_border = "#2A2420"
+cursor_fg = "#F5F0EB"
+selection_bg = "#F0E0D8"
+selection_fg = "#2A2420"
+split = "#5A6A7A"
+compose_cursor = "#C05030"
+scrollbar_thumb = "#E0D8D0"
+
+ansi = ["#1A1512", "#B02035", "#5A7A4A", "#B08060", "#5A6A7A", "#8A5A6A", "#6A8A8A", "#6B5F58"]
+brights = ["#A0A8B0", "#e7bcc2", "#ced7c9", "#e7d9cf", "#ced2d7", "#dcced2", "#d2dcdc", "#2A2420"]
+
+[colors.tab_bar]
+inactive_tab_edge = "#EAE3DC"
+background = "#F5F0EB"
+
+[colors.tab_bar.active_tab]
+fg_color = "#EAE3DC"
+bg_color = "#5A6A7A"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#B0A8A0"
+bg_color = "#E0D8D0"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#5A6A7A"
+bg_color = "#E0D8D0"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#5A6A7A"
+bg_color = "#F5F0EB"
+intensity = "Bold"
+
+[colors.tab_bar.new_tab]
+fg_color = "#5A6A7A"
+bg_color = "#F5F0EB"
+
+[metadata]
+aliases = []
+author = "itachi.nvim"
+name = "itachi_light"

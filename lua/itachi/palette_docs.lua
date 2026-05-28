@@ -2,8 +2,6 @@ local Util = require("itachi.util")
 
 local M = {}
 
-local palette = require("itachi.colors.dark")
-
 local core = {
   { token = "bg", use = "main background" },
   { token = "bg_dark", use = "deeper panels, side areas" },
@@ -75,7 +73,7 @@ local function markdown_table(header, rows)
   return table.concat(lines, "\n")
 end
 
-local function palette_rows(entries, first_col)
+local function palette_rows(palette, entries, first_col)
   local rows = {}
   for _, entry in ipairs(entries) do
     local hex = palette[entry.token]
@@ -84,19 +82,22 @@ local function palette_rows(entries, first_col)
   return markdown_table({ first_col, "Hex", "Preview", "Use" }, rows)
 end
 
-function M.generate()
-  local markdown = table.concat({
-    "# Itachi Dark Palette",
+function M.generate_style(style)
+  local palette = require("itachi.colors." .. style)
+  local style_title = style:gsub("^%l", string.upper)
+
+  return table.concat({
+    "# Itachi " .. style_title .. " Palette",
     "",
-    "Generated from `lua/itachi/colors/dark.lua`. This file should not be edited by hand.",
+    "Generated from `lua/itachi/colors/" .. style .. ".lua`. This file should not be edited by hand.",
     "",
     "## Core Palette",
     "",
-    palette_rows(core, "Token"),
+    palette_rows(palette, core, "Token"),
     "",
     "## Accents",
     "",
-    palette_rows(accents, "Accent"),
+    palette_rows(palette, accents, "Accent"),
     "",
     "## Semantic Map",
     "",
@@ -110,21 +111,37 @@ function M.generate()
     "",
     "## Source",
     "",
-    "- Palette source: `lua/itachi/colors/dark.lua`",
+    "- Palette source: `lua/itachi/colors/" .. style .. ".lua`",
     "- Extras source: generated via `./scripts/build`",
     "- Refresh docs: `./scripts/palette` or `./scripts/build`",
   }, "\n")
+end
+
+function M.generate()
+  local dark_md = M.generate_style("dark")
+  local light_md = M.generate_style("light")
+
+  Util.write("docs/palette.md", dark_md .. "\n\n---\n\n" .. light_md .. "\n")
 
   local json = vim.json.encode({
-    style = "dark",
-    source = "lua/itachi/colors/dark.lua",
-    core = core,
-    accents = accents,
-    semantic = semantic,
-    palette = palette,
+    dark = {
+      style = "dark",
+      source = "lua/itachi/colors/dark.lua",
+      core = core,
+      accents = accents,
+      semantic = semantic,
+      palette = require("itachi.colors.dark"),
+    },
+    light = {
+      style = "light",
+      source = "lua/itachi/colors/light.lua",
+      core = core,
+      accents = accents,
+      semantic = semantic,
+      palette = require("itachi.colors.light"),
+    },
   })
 
-  Util.write("docs/palette.md", markdown .. "\n")
   Util.write("docs/palette.json", json .. "\n")
 end
 

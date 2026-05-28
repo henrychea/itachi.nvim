@@ -1,0 +1,22 @@
+// Tokyonight Zellij Colors
+// Add this file to your `CONFIG_DIR/themes` directory as described here:
+// https://zellij.dev/documentation/themes#getting-zellij-to-pick-up-the-theme
+
+themes {
+    itachi_light {
+        fg "#2A2420"
+        bg "#E0D8D0"
+        // Black should match the terminal background color
+        // This ensures the top and bottom bars are transparent
+        black "#F5F0EB"
+        red "#B02035"
+        green "#5A7A4A"
+        yellow "#B08060"
+        blue "#5A6A7A"
+        magenta "#8A5A6A"
+        cyan "#6A8A8A"
+        white "#6B5F58"
+        orange "#C05030"
+    }
+}
+

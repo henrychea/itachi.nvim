@@ -12,18 +12,18 @@ it("did proper init", function()
   assert.same("dark", vim.o.background)
 end)
 
-describe("loading is dark-only", function()
+describe("loading respects style", function()
   it("loads dark", function()
-    vim.o.background = "dark"
-    vim.cmd.colorscheme("itachi")
+    vim.o.background = "light"
+    Init.load({ style = "dark" })
     assert.same("dark", vim.o.background)
     assert.same("itachi", vim.g.colors_name)
   end)
 
-  it("forces dark from light", function()
-    vim.o.background = "light"
-    vim.cmd.colorscheme("itachi")
-    assert.same("dark", vim.o.background)
+  it("loads light", function()
+    vim.o.background = "dark"
+    Init.load({ style = "light" })
+    assert.same("light", vim.o.background)
     assert.same("itachi", vim.g.colors_name)
   end)
 end)

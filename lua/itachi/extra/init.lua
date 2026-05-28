@@ -48,16 +48,16 @@ M.extras = {
   zellij           = { ext = "kdl", url = "https://zellij.dev/", label = "Zellij" },
 }
 
-function M.setup()
+function M.generate(style)
   local itachi = require("itachi.theme")
-  vim.o.background = "dark"
+  vim.o.background = style == "light" and "light" or "dark"
 
-  local colors, groups, opts = itachi.setup({ style = "dark", plugins = { all = true } })
+  local colors, groups, opts = itachi.setup({ style = style, plugins = { all = true } })
   colors["_repo_url"] = "https://github.com/monkedevlife/itachi.nvim"
   colors["_upstream_url"] = "https://raw.githubusercontent.com/monkedevlife/itachi.nvim/main/extras/"
-  colors["_style_name"] = "Itachi Dark"
-  colors["_name"] = "itachi_dark"
-  colors["_style"] = "dark"
+  colors["_style_name"] = style == "light" and "Itachi Light" or "Itachi Dark"
+  colors["_name"] = style == "light" and "itachi_light" or "itachi_dark"
+  colors["_style"] = style
 
   local names = vim.tbl_keys(M.extras)
   table.sort(names)
@@ -69,7 +69,7 @@ function M.setup()
       .. (info.subdir and "/" .. info.subdir .. "/" or "")
       .. "/itachi"
       .. (info.sep or "_")
-      .. "dark"
+      .. style
       .. "."
       .. info.ext
     fname = string.gsub(fname, "%.$", "")
@@ -86,6 +86,11 @@ function M.setup()
     end
     Util.write("extras/" .. fname, content)
   end
+end
+
+function M.setup()
+  M.generate("dark")
+  M.generate("light")
 end
 
 M.setup()

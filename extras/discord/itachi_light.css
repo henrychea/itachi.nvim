@@ -1,0 +1,18 @@
+/* Itachi Theme for Discord/BetterDiscord */
+.theme-dark {
+  --background-primary: #F5F0EB;
+  --background-secondary: #EAE3DC;
+  --background-secondary-alt: #EAE3DC;
+  --background-tertiary: #E0D8D0;
+  --background-accent: #C04050;
+  --text-normal: #2A2420;
+  --text-muted: #6B5F58;
+  --channels-default: #B0A8A0;
+  --interactive-normal: #6B5F58;
+  --interactive-hover: #2A2420;
+  --interactive-active: #6A7A8A;
+  --brand-experiment: #5A6A7A;
+  --danger: #C03045;
+  --status-positive: #5A7A4A;
+  --status-warning: #C05030;
+}

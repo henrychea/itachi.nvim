@@ -1,0 +1,36 @@
+style:
+  name: itachi_light
+  body:
+    fgColor: '#2A2420'
+    bgColor: '#EAE3DC'
+    secondaryTextColor: '#6B5F58'
+    tertiaryTextColor: '#6B5F58'
+    borderColor: '#B0A8A0'
+  stat_table:
+    keyFgColor: '#B08060'
+    valueFgColor: '#2A2420'
+    logoColor: '#B08060'
+  proc_table:
+    fgColor: '#5A6A7A'
+    fgWarning: '#B08060'
+    fgPending: '#B0A8A0'
+    fgCompleted: '#5A7A4A'
+    fgError: '#C03045'
+    headerFgColor: '#2A2420'
+  help:
+    fgColor: '#6A7A8A'
+    keyColor: '#2A2420'
+    hlColor: '#5A7A4A'
+    categoryFgColor: '#4A5A6A'
+  dialog:
+    fgColor: '#6A7A8A'
+    bgColor: '#1A1512'
+    contrastBgColor: '#F5F0EB'
+    attentionBgColor: '#C03045'
+    buttonFgColor: '#1A1512'
+    buttonBgColor: '#E0D8D0'
+    buttonFocusFgColor: '#1A1512'
+    buttonFocusBgColor: '#5A6A7A'
+    labelFgColor: '#B08060'
+    fieldFgColor: '#1A1512'
+    fieldBgColor: '#D0C8C0'

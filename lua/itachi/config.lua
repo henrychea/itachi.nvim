@@ -1,6 +1,6 @@
 local M = {}
 
-M.version = "1.0.0"
+M.version = "1.1.0"
 
 ---@class itachi.Config
 ---@field on_colors fun(colors: ColorScheme)

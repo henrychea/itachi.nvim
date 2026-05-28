@@ -23,7 +23,7 @@ function M.generate(colors)
   local theme = {
     ["$schema"] = "vscode://schemas/color-theme",
     name = colors._style_name,
-    type = "dark",
+    type = colors._style == "light" and "light" or "dark",
     semanticHighlighting = true,
     colors = {
       ["focusBorder"] = colors.border_highlight,
@@ -39,7 +39,7 @@ function M.generate(colors)
       ["input.border"] = colors.border,
       ["input.placeholderForeground"] = colors.comment,
       ["list.activeSelectionBackground"] = active_bg,
-      ["list.activeSelectionForeground"] = colors.white,
+      ["list.activeSelectionForeground"] = colors._style == "light" and colors.red or colors.white,
       ["list.hoverBackground"] = hover_bg,
       ["list.highlightForeground"] = colors.orange1,
       ["list.inactiveSelectionBackground"] = active_bg,

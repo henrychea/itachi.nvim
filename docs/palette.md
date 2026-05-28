@@ -67,3 +67,75 @@ Generated from `lua/itachi/colors/dark.lua`. This file should not be edited by h
 - Palette source: `lua/itachi/colors/dark.lua`
 - Extras source: generated via `./scripts/build`
 - Refresh docs: `./scripts/palette` or `./scripts/build`
+
+---
+
+# Itachi Light Palette
+
+Generated from `lua/itachi/colors/light.lua`. This file should not be edited by hand.
+
+## Core Palette
+
+| Token | Hex | Preview | Use |
+|---|---|---|---|
+| bg | `#F5F0EB` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#F5F0EB;"></span> | main background |
+| bg_dark | `#EAE3DC` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#EAE3DC;"></span> | deeper panels, side areas |
+| bg_float | `#FDF8F3` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#FDF8F3;"></span> | floats, popups |
+| bg_highlight | `#E0D8D0` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#E0D8D0;"></span> | cursorline, subtle active bg |
+| bg_visual | `#F0E0D8` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#F0E0D8;"></span> | visual selection |
+| bg_search | `#F5D5D0` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#F5D5D0;"></span> | search highlight |
+| fg | `#2A2420` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#2A2420;"></span> | main text |
+| fg_dark | `#6B5F58` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#6B5F58;"></span> | secondary text |
+| fg_gutter | `#B0A8A0` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#B0A8A0;"></span> | line numbers, gutter text |
+| comment | `#9A9590` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#9A9590;"></span> | comments |
+| border | `#D5CEC7` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#D5CEC7;"></span> | borders |
+| border_highlight | `#C04050` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#C04050;"></span> | active border |
+| black | `#1A1512` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#1A1512;"></span> | deepest black |
+| white | `#FDF8F3` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#FDF8F3;"></span> | brightest light |
+
+## Accents
+
+| Accent | Hex | Preview | Use |
+|---|---|---|---|
+| red | `#B02035` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#B02035;"></span> | main Itachi accent, keywords |
+| red1 | `#C03045` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#C03045;"></span> | errors, active hot accent |
+| red2 | `#8A1A2A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#8A1A2A;"></span> | muted crimson, diff delete |
+| orange | `#C05030` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#C05030;"></span> | warnings, search, match |
+| orange1 | `#D09070` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#D09070;"></span> | selection, references, pale accent |
+| yellow | `#B08060` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#B08060;"></span> | secondary warm accent |
+| green | `#5A7A4A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#5A7A4A;"></span> | strings, success soft |
+| green1 | `#6A8A5A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#6A8A5A;"></span> | bright success |
+| blue | `#5A6A7A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#5A6A7A;"></span> | cool support |
+| blue1 | `#6A7A8A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#6A7A8A;"></span> | functions, types |
+| blue2 | `#8A9AAA` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#8A9AAA;"></span> | info |
+| blue5 | `#4A5A6A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#4A5A6A;"></span> | operators, muted cool |
+| blue7 | `#D0C8C0` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#D0C8C0;"></span> | diff/change dark cool bg |
+| magenta | `#8A5A6A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#8A5A6A;"></span> | specials |
+| magenta2 | `#A06070` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#A06070;"></span> | stronger special accent |
+| purple | `#7A5A6A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#7A5A6A;"></span> | mystical/genjutsu accent |
+| teal | `#5A7A7A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#5A7A7A;"></span> | hint/support |
+| cyan | `#6A8A8A` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#6A8A8A;"></span> | hint/info rare |
+| terminal_black | `#A0A8B0` | <span style="display:inline-block; width:1.5em; height:1.5em; border:1px solid #555; border-radius:3px; background:#A0A8B0;"></span> | terminal bright black |
+
+## Semantic Map
+
+| Meaning | Token |
+|---|---|
+| main background | `bg` |
+| main text | `fg` |
+| comments | `comment` |
+| primary brand accent | `red` |
+| errors | `red1` |
+| warnings | `orange` |
+| selection / references | `orange1` |
+| info | `blue2` |
+| hints | `cyan` |
+| functions / types | `blue1` or `purple` |
+| visual select | `bg_visual` |
+| search | `bg_search` |
+
+## Source
+
+- Palette source: `lua/itachi/colors/light.lua`
+- Extras source: generated via `./scripts/build`
+- Refresh docs: `./scripts/palette` or `./scripts/build`

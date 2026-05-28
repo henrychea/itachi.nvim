@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# Itachi Alacritty Colors
+# Theme: Itachi Light
+# Upstream: https://raw.githubusercontent.com/monkedevlife/itachi.nvim/main/extras/
+# -----------------------------------------------------------------------------
+
+# Default colors
+[colors.primary]
+background = '#F5F0EB'
+foreground = '#2A2420'
+
+# Normal colors
+[colors.normal]
+black = '#1A1512'
+red = '#B02035'
+green = '#5A7A4A'
+yellow = '#B08060'
+blue = '#5A6A7A'
+magenta = '#8A5A6A'
+cyan = '#6A8A8A'
+white = '#6B5F58'
+
+# Bright colors
+[colors.bright]
+black = '#A0A8B0'
+red = '#e7bcc2'
+green = '#ced7c9'
+yellow = '#e7d9cf'
+blue = '#ced2d7'
+magenta = '#dcced2'
+cyan = '#d2dcdc'
+white = '#2A2420'
