@@ -10,7 +10,7 @@ function M.generate(colors)
 
 # Itachi colors for Tmux
 
-set -g mode-style "fg=${white},bg=${fg_gutter}"
+set -g mode-style "fg=${black},bg=${yellow}"
 
 set -g message-style "fg=${white},bg=${fg_gutter}"
 set -g message-command-style "fg=${white},bg=${fg_gutter}"

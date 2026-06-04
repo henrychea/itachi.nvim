@@ -2,7 +2,7 @@
 
 # Itachi colors for Tmux
 
-set -g mode-style "fg=#FDF8F3,bg=#B0A8A0"
+set -g mode-style "fg=#1A1512,bg=#B08060"
 
 set -g message-style "fg=#FDF8F3,bg=#B0A8A0"
 set -g message-command-style "fg=#FDF8F3,bg=#B0A8A0"

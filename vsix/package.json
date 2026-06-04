@@ -29,7 +29,7 @@
   ],
   "contributes": {
     "themes": [
-      {"path":"./themes/itachi-dark-color-theme.json","label":"Itachi Dark","uiTheme":"vs-dark"},{"path":"./themes/itachi-light-color-theme.json","label":"Itachi Light","uiTheme":"vs"}
+      {"uiTheme":"vs-dark","path":"./themes/itachi-dark-color-theme.json","label":"Itachi Dark"},{"uiTheme":"vs","path":"./themes/itachi-light-color-theme.json","label":"Itachi Light"}
     ]
   }
 }
