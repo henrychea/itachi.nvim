@@ -128,4 +128,41 @@ function M.cache.clear()
   uv.fs_unlink(M.cache.file("light"))
 end
 
+
+---Detect if the OS is in dark mode.
+---macOS: checks AppleInterfaceStyle via defaults(1).
+---Linux: checks GNOME gsettings color-scheme, then gtk-theme.
+---@return boolean
+function M.is_dark()
+  local sysname = uv.os_uname().sysname:lower()
+  if sysname == "darwin" then
+    local f = io.popen("defaults read -g AppleInterfaceStyle 2>/dev/null")
+    if f then
+      local result = f:read("*a")
+      f:close()
+      return result:match("Dark") ~= nil
+    end
+  elseif sysname == "linux" then
+    -- GNOME 42+ uses color-scheme key
+    local f = io.popen("gsettings get org.gnome.desktop.interface color-scheme 2>/dev/null")
+    if f then
+      local result = f:read("*a")
+      f:close()
+      if result:match("prefer%-dark") then
+        return true
+      end
+    end
+    -- Older GNOME: check gtk-theme for "dark"
+    f = io.popen("gsettings get org.gnome.desktop.interface gtk-theme 2>/dev/null")
+    if f then
+      local result = f:read("*a"):lower()
+      f:close()
+      if result:match("dark") then
+        return true
+      end
+    end
+  end
+  return false
+end
+
 return M

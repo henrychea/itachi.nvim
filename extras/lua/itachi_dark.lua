@@ -1,6 +1,5 @@
 local colors = {
   _name = "itachi_dark",
-  _repo_url = "https://github.com/monkedevlife/itachi.nvim",
   _style = "dark",
   bg = "#0A0B0F",
   bg_dark = "#07080B",

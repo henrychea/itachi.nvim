@@ -2,8 +2,9 @@ local M = {}
 
 ---@param style? string
 function M.get(style)
+  style = style or vim.o.background or "dark"
   local colors = require("itachi.colors").setup({
-    style = style or "dark",
+    style = style,
   })
 
   local hl = {}

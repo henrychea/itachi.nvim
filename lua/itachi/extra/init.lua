@@ -35,7 +35,7 @@ M.extras = {
   sublime          = { ext = "tmTheme", url = "https://www.sublimetext.com/docs/themes", label = "Sublime Text" },
   spotify_player   = { ext = "toml", url = "https://github.com/aome510/spotify-player", label = "Spotify Player" },
   tailwindv4       = { ext = "css", url = "https://tailwindcss.com", label = "Tailwind CSS (v4)" },
-  tmux             = { ext = "tmux", url = "https://github.com/tmux/tmux/wiki", label = "Tmux" },
+  tmux             = { ext = "tmux", url = "https://github.com/tmux/tmux/wiki", label = "Tmux", smart = true },
   vim              = { ext = "vim", url = "https://vimhelp.org/", label = "Vim", subdir = "colors", sep = "-" },
   vimium           = { ext = "css", url = "https://vimium.github.io/", label = "Vimium" },
   vivaldi          = { ext = "json", url = "https://vivaldi.com", label = "Vivaldi" },
@@ -52,8 +52,7 @@ function M.generate(style)
   local itachi = require("itachi.theme")
   vim.o.background = style == "light" and "light" or "dark"
 
-  local colors, groups, opts = itachi.setup({ style = style, plugins = { all = true } })
-  colors["_repo_url"] = "https://github.com/monkedevlife/itachi.nvim"
+  local colors, groups, opts = itachi.setup({ style = style, auto = false, plugins = { all = true } })
   colors["_upstream_url"] = "https://raw.githubusercontent.com/monkedevlife/itachi.nvim/main/extras/"
   colors["_style_name"] = style == "light" and "Itachi Light" or "Itachi Dark"
   colors["_name"] = style == "light" and "itachi_light" or "itachi_dark"
@@ -64,12 +63,14 @@ function M.generate(style)
 
   for _, extra in ipairs(names) do
     local info = M.extras[extra]
+    if info.smart and style == "light" then
+      goto continue
+    end
     local plugin = require("itachi.extra." .. extra)
     local fname = extra
       .. (info.subdir and "/" .. info.subdir .. "/" or "")
       .. "/itachi"
-      .. (info.sep or "_")
-      .. style
+      .. (info.smart and "" or (info.sep or "_") .. style)
       .. "."
       .. info.ext
     fname = string.gsub(fname, "%.$", "")
@@ -85,6 +86,7 @@ function M.generate(style)
       end
     end
     Util.write("extras/" .. fname, content)
+    ::continue::
   end
 end
 

@@ -7,6 +7,7 @@ M.version = "1.1.0"
 ---@field on_highlights fun(highlights: itachi.Highlights, colors: ColorScheme)
 M.defaults = {
   style = "dark",
+  auto = true,
   transparent = false,
   terminal_colors = true,
   styles = {
