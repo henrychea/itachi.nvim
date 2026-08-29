@@ -5,7 +5,7 @@ local M = {}
 
 function M.generate_style(style)
   local colors = require("itachi.colors").setup({ style = style })
-  colors._repo_url = "https://github.com/monkedevlife/itachi.nvim"
+  colors._repo_url = "https://github.com/henrychea/itachi.nvim"
   colors._style_name = style == "light" and "Itachi Light" or "Itachi Dark"
   colors._name = style == "light" and "itachi-light-color-theme" or "itachi-dark-color-theme"
   colors._style = style
@@ -29,17 +29,17 @@ function M.generate()
 {
   "name": "itachi-theme",
   "displayName": "Itachi Theme",
-  "publisher": "monkedevlife",
+  "publisher": "henrychea",
   "version": "%s",
   "description": "VS Code theme inspired by Itachi Uchiha.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/monkedevlife/itachi.nvim.git"
+    "url": "https://github.com/henrychea/itachi.nvim.git"
   },
-  "homepage": "https://github.com/monkedevlife/itachi.nvim",
+  "homepage": "https://github.com/henrychea/itachi.nvim",
   "bugs": {
-    "url": "https://github.com/monkedevlife/itachi.nvim/issues"
+    "url": "https://github.com/henrychea/itachi.nvim/issues"
   },
   "engines": {
     "vscode": "^1.74.0"

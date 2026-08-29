@@ -17,7 +17,7 @@ for long coding sessions.
 
 ```lua
 {
-  "monkedevlife/itachi.nvim",
+  "henrychea/itachi.nvim",
   lazy = false,
   priority = 1000,
   opts = {},
@@ -105,7 +105,7 @@ See `docs/palette.md` for the generated markdown palette table and `docs/palette
 ## Release
 
 - Version: `1.0.0`
-- Repository: `https://github.com/monkedevlife/itachi.nvim`
+- Repository: `https://github.com/henrychea/itachi.nvim`
 - License: MIT
 
 ## License

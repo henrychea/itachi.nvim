@@ -31,7 +31,7 @@ INSTALLATION                            *itachi.nvim-itachi.nvim-installation*
 
 >lua
     {
-      "monkedevlife/itachi.nvim",
+      "henrychea/itachi.nvim",
       lazy = false,
       priority = 1000,
       opts = {},

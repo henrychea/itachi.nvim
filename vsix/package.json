@@ -1,17 +1,17 @@
 {
   "name": "itachi-theme",
   "displayName": "Itachi Theme",
-  "publisher": "monkedevlife",
+  "publisher": "henrychea",
   "version": "1.1.0",
   "description": "VS Code theme inspired by Itachi Uchiha.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/monkedevlife/itachi.nvim.git"
+    "url": "https://github.com/henrychea/itachi.nvim.git"
   },
-  "homepage": "https://github.com/monkedevlife/itachi.nvim",
+  "homepage": "https://github.com/henrychea/itachi.nvim",
   "bugs": {
-    "url": "https://github.com/monkedevlife/itachi.nvim/issues"
+    "url": "https://github.com/henrychea/itachi.nvim/issues"
   },
   "engines": {
     "vscode": "^1.74.0"
@@ -29,7 +29,7 @@
   ],
   "contributes": {
     "themes": [
-      {"uiTheme":"vs-dark","path":"./themes/itachi-dark-color-theme.json","label":"Itachi Dark"},{"uiTheme":"vs","path":"./themes/itachi-light-color-theme.json","label":"Itachi Light"}
+      {"path":"./themes/itachi-dark-color-theme.json","label":"Itachi Dark","uiTheme":"vs-dark"},{"path":"./themes/itachi-light-color-theme.json","label":"Itachi Light","uiTheme":"vs"}
     ]
   }
 }

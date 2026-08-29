@@ -55,7 +55,7 @@ function M.generate(style)
   vim.o.background = style == "light" and "light" or "dark"
 
   local colors, groups, opts = itachi.setup({ style = style, auto = false, plugins = { all = true } })
-  colors["_upstream_url"] = "https://raw.githubusercontent.com/monkedevlife/itachi.nvim/main/extras/"
+  colors["_upstream_url"] = "https://raw.githubusercontent.com/henrychea/itachi.nvim/main/extras/"
   colors["_style_name"] = style == "light" and "Itachi Light" or "Itachi Dark"
   colors["_name"] = style == "light" and "itachi_light" or "itachi_dark"
   colors["_style"] = style
