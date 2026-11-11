@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "itachi.nvim"
+            }
+        ],
+        "Category": "",
+        "Description": "Itachi Light Plasma 6 style",
+        "EnabledByDefault": true,
+        "Id": "Itachi-Light",
+        "License": "MIT",
+        "Name": "Itachi Light",
+        "Version": "1.1.0",
+        "Website": "https://github.com/henrychea/itachi.nvim"
+    },
+    "X-Plasma-API": "5.0"
+}

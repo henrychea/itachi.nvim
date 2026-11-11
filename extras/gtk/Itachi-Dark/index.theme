@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Itachi-Dark
+Comment=Itachi Dark — warm ash and crimson
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Itachi-Dark
+IconTheme=breeze
+CursorTheme=breeze_cursors

@@ -83,7 +83,13 @@ Terminal and tool extras are auto-generated from the palette. Regenerate them wi
 
 Generated extras include: Kitty, Alacritty, WezTerm, tmux, fzf, Ghostty, iTerm2,
 Xresources, Fish, btop, lazygit, delta, eza, foot, gitui, PrismJS, Discord,
-Slack, Yazi, Helix, Vim, and 20+ more.
+Slack, Yazi, Helix, Hyprland, Vim, and 20+ more.
+
+GTK 3/4 themes and KDE Plasma 6 color schemes/styles are generated as directory
+trees under `extras/gtk/` and `extras/plasma/`. Install the GTK themes to
+`~/.local/share/themes/`, the Plasma color schemes to
+`~/.local/share/color-schemes/`, and the Plasma styles to
+`~/.local/share/plasma/desktoptheme/`.
 
 ## VS Code
 

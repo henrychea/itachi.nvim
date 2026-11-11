@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "itachi.nvim"
+            }
+        ],
+        "Category": "",
+        "Description": "Itachi Dark Plasma 6 style",
+        "EnabledByDefault": true,
+        "Id": "Itachi-Dark",
+        "License": "MIT",
+        "Name": "Itachi Dark",
+        "Version": "1.1.0",
+        "Website": "https://github.com/henrychea/itachi.nvim"
+    },
+    "X-Plasma-API": "5.0"
+}

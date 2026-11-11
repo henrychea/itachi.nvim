@@ -2,7 +2,10 @@ local Util = require("itachi.util")
 
 local M = {}
 
---- @type table<string, {ext:string, url:string, label:string, subdir?: string, sep?:string}>
+--- An extra normally writes one file per style. `tree = true` marks extras that
+--- return a table of `{ [relative_path] = contents }` instead, for themes that
+--- need a directory layout.
+--- @type table<string, {ext:string, url:string, label:string, subdir?: string, sep?:string, tree?:boolean}>
 M.extras = {
   aerc             = { ext = "ini", url = "https://git.sr.ht/~rjarry/aerc/", label = "Aerc" },
   alacritty        = { ext = "toml", url = "https://github.com/alacritty/alacritty", label = "Alacritty" },
@@ -21,7 +24,9 @@ M.extras = {
   ghostty          = { ext = "", url = "https://github.com/ghostty-org/ghostty", label = "Ghostty" },
   gitui            = { ext = "ron", url = "https://github.com/extrawurst/gitui", label = "GitUI" },
   gnome_terminal   = { ext = "dconf", url = "https://gitlab.gnome.org/GNOME/gnome-terminal", label = "GNOME Terminal" },
+  gtk              = { ext = "css", url = "https://www.gtk.org/", label = "GTK 3/4", tree = true },
   helix            = { ext = "toml", url = "https://helix-editor.com/", label = "Helix" },
+  hyprland         = { ext = "conf", url = "https://wiki.hyprland.org/Configuring/Variables/", label = "Hyprland" },
   iterm            = { ext = "itermcolors", url = "https://iterm2.com/", label = "iTerm" },
   kitty            = { ext = "conf", url = "https://sw.kovidgoyal.net/kitty/conf.html", label = "Kitty" },
   konsole          = { ext = "colorscheme", url = "https://konsole.kde.org/", label = "Konsole" },
@@ -30,6 +35,7 @@ M.extras = {
   opencode         = { ext = "json", url = "https://github.com/sst/opencode", label = "opencode" },
   omp              = { ext = "json", url = "https://ohmyposh.dev/docs", label = "Oh My Posh" },
   pi               = { ext = "json", url = "https://github.com/badlogic/pi-mono", label = "pi" },
+  plasma           = { ext = "colors", url = "https://kde.org/plasma-desktop/", label = "KDE Plasma 6", tree = true },
   prism            = { ext = "js", url = "https://prismjs.com", label = "Prism" },
   process_compose  = { ext = "yaml", url = "https://f1bonacc1.github.io/process-compose/", label = "process-compose" },
   qterminal        = { ext = "colorscheme", url = "https://github.com/lxqt/qterminal", label = "QTerminal" },
@@ -69,14 +75,6 @@ function M.generate(style)
       goto continue
     end
     local plugin = require("itachi.extra." .. extra)
-    local fname = extra
-      .. (info.subdir and "/" .. info.subdir .. "/" or "")
-      .. "/itachi"
-      .. (info.smart and "" or (info.sep or "_") .. style)
-      .. "."
-      .. info.ext
-    fname = string.gsub(fname, "%.$", "")
-    print("[write] " .. fname)
     local content
     if plugin.generate then
       local ok, ret = pcall(plugin.generate, colors, groups, opts)
@@ -87,7 +85,27 @@ function M.generate(style)
         content = plugin.generate(colors)
       end
     end
-    Util.write("extras/" .. fname, content)
+
+    if info.tree then
+      local files = content or {}
+      local paths = vim.tbl_keys(files)
+      table.sort(paths)
+      for _, rel in ipairs(paths) do
+        local fname = extra .. "/" .. rel
+        print("[write] " .. fname)
+        Util.write("extras/" .. fname, files[rel])
+      end
+    else
+      local fname = extra
+        .. (info.subdir and "/" .. info.subdir .. "/" or "")
+        .. "/itachi"
+        .. (info.smart and "" or (info.sep or "_") .. style)
+        .. "."
+        .. info.ext
+      fname = string.gsub(fname, "%.$", "")
+      print("[write] " .. fname)
+      Util.write("extras/" .. fname, content)
+    end
     ::continue::
   end
 end
