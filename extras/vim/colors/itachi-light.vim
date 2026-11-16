@@ -204,7 +204,7 @@ hi PmenuThumb guibg=#B0A8A0
 hi PreProc guibg=NONE guifg=#6A8A8A
 hi Question guibg=NONE guifg=#8A9AAA
 hi QuickFixLine gui=bold guibg=#F0E0D8
-hi Search guibg=#beb6af guifg=#2A2420
+hi Search guibg=#F5D5D0 guifg=#2A2420
 hi SignColumn guibg=#F5F0EB guifg=#B0A8A0
 hi SignColumnSB guibg=#EAE3DC guifg=#B0A8A0
 hi Sneak guibg=#8A5A6A guifg=#E0D8D0

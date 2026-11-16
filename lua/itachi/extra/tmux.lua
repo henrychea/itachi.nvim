@@ -85,33 +85,25 @@ function M.generate(_)
     util.template([[set -g status-right-style ${none}]], d),
     "",
 
-    -- status-left
+    -- status-left (flat blocks, no powerline separators)
     if_shell(
-      [[  set -g status-left "#[fg=${black},bg=${blue},bold] #S #[fg=${blue},bg=${bg_statusline},nobold,nounderscore,noitalics]"]],
-      [[  set -g status-left "#[fg=${black},bg=${blue},bold] #S #[fg=${blue},bg=${bg_statusline},nobold,nounderscore,noitalics]"]]
+      [[  set -g status-left "#[fg=${blue},bold]#S #[fg=${fg_gutter},nobold]|#[default] "]],
+      [[  set -g status-left "#[fg=${blue},bold]#S #[fg=${fg_gutter},nobold]|#[default] "]]
     ),
     "",
 
-    -- status-right (12h)
+    -- status-right: 24h clock only. Date and hostname are dropped so the
+    -- bar stays short enough to read when the terminal is narrow.
     if_shell(
-      [[  set -g status-right "#[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${blue},bg=${bg_statusline}] #{prefix_highlight} #[fg=${fg_gutter},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${white},bg=${fg_gutter}] %Y-%m-%d  %I:%M %p #[fg=${white},bg=${fg_gutter},nobold,nounderscore,noitalics]#[fg=${black},bg=${blue},bold] #h "]],
-      [[  set -g status-right "#[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${blue},bg=${bg_statusline}] #{prefix_highlight} #[fg=${fg_gutter},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${white},bg=${fg_gutter}] %Y-%m-%d  %I:%M %p #[fg=${white},bg=${fg_gutter},nobold,nounderscore,noitalics]#[fg=${black},bg=${blue},bold] #h "]]
+      [[  set -g status-right "#{prefix_highlight}#[fg=${white}] %H:%M"]],
+      [[  set -g status-right "#{prefix_highlight}#[fg=${white}] %H:%M"]]
     ),
-    "",
-
-    -- status-right (24h override)
-    "if-shell '[ \"$(tmux show-option -gqv \\\"clock-mode-style\\\")\" == \"24\" ]' {",
-    if_shell(
-      [[  set -g status-right "#[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${blue},bg=${bg_statusline}] #{prefix_highlight} #[fg=${fg_gutter},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${white},bg=${fg_gutter}] %Y-%m-%d  %H:%M #[fg=${white},bg=${fg_gutter},nobold,nounderscore,noitalics]#[fg=${black},bg=${blue},bold] #h "]],
-      [[  set -g status-right "#[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${blue},bg=${bg_statusline}] #{prefix_highlight} #[fg=${fg_gutter},bg=${bg_statusline},nobold,nounderscore,noitalics]#[fg=${white},bg=${fg_gutter}] %Y-%m-%d  %H:%M #[fg=${white},bg=${fg_gutter},nobold,nounderscore,noitalics]#[fg=${black},bg=${blue},bold] #h "]]
-    ),
-    "}",
     "",
 
     -- window-status-activity-style
     if_shell(
-      [[  setw -g window-status-activity-style "underscore,fg=${fg_sidebar},bg=${bg_statusline}"]],
-      [[  setw -g window-status-activity-style "underscore,fg=${fg_sidebar},bg=${bg_statusline}"]]
+      [[  setw -g window-status-activity-style "underscore,fg=${white}"]],
+      [[  setw -g window-status-activity-style "underscore,fg=${white}"]]
     ),
     "setw -g window-status-separator \"\"",
     "",
@@ -123,27 +115,30 @@ function M.generate(_)
     ),
     "",
 
-    -- window-status-format
+    -- window-status-format (no separator glyphs; blocks butt up flat)
     if_shell(
-      [[  setw -g window-status-format "#[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]#[default] #I  #W #F #[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]"]],
-      [[  setw -g window-status-format "#[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]#[default] #I  #W #F #[fg=${bg_statusline},bg=${bg_statusline},nobold,nounderscore,noitalics]"]]
+      [[  setw -g window-status-format "#I #W #F "]],
+      [[  setw -g window-status-format "#I #W #F "]]
     ),
     "",
 
     -- window-status-current-format
     if_shell(
-      [[  setw -g window-status-current-format "#[fg=${bg_statusline},bg=${fg_gutter},nobold,nounderscore,noitalics]#[fg=${white},bg=${fg_gutter},bold] #I  #W #F #[fg=${fg_gutter},bg=${bg_statusline},nobold,nounderscore,noitalics]"]],
-      [[  setw -g window-status-current-format "#[fg=${bg_statusline},bg=${fg_gutter},nobold,nounderscore,noitalics]#[fg=${white},bg=${fg_gutter},bold] #I  #W #F #[fg=${fg_gutter},bg=${bg_statusline},nobold,nounderscore,noitalics]"]]
+      [[  setw -g window-status-current-format "#[fg=${white},bold]#I #W #F #[default]"]],
+      [[  setw -g window-status-current-format "#[fg=${white},bold]#I #W #F #[default]"]]
     ),
     "",
 
     -- prefix-highlight support
-    "# tmux-plugins/tmux-prefix-highlight support",
+    "# tmux-plugins/tmux-prefix-highlight support (text-only, no glyphs)",
     if_shell(
-      [[  set -g @prefix_highlight_output_prefix "#[fg=${yellow}]#[bg=${bg_statusline}]#[fg=${bg_statusline}]#[bg=${yellow}]"]],
-      [[  set -g @prefix_highlight_output_prefix "#[fg=${yellow}]#[bg=${bg_statusline}]#[fg=${bg_statusline}]#[bg=${yellow}]"]]
+      [[  set -g @prefix_highlight_fg "${yellow}"
+  set -g @prefix_highlight_bg "${bg_statusline}"]],
+      [[  set -g @prefix_highlight_fg "${yellow}"
+  set -g @prefix_highlight_bg "${bg_statusline}"]]
     ),
-    util.template([[set -g @prefix_highlight_output_suffix ""]], d),
+    "set -g @prefix_highlight_output_prefix \"\"",
+    "set -g @prefix_highlight_output_suffix \"\"",
   }, "\n")
 
   return tmux
