@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "itachi.nvim"
+            }
+        ],
+        "Category": "",
+        "Description": "Itachi Light global theme for KDE Plasma 6",
+        "EnabledByDefault": true,
+        "Id": "org.itachi.light.desktop",
+        "License": "MIT",
+        "Name": "Itachi Light",
+        "Version": "1.1.0",
+        "Website": "https://github.com/henrychea/itachi.nvim"
+    },
+    "X-Plasma-APIVersion": "2"
+}

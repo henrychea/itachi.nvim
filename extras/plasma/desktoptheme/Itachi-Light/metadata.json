@@ -1,4 +1,5 @@
 {
+    "KPackageStructure": "Plasma/DesktopTheme",
     "KPlugin": {
         "Authors": [
             {
@@ -6,11 +7,11 @@
             }
         ],
         "Category": "",
-        "Description": "Itachi Dark Plasma 6 style",
+        "Description": "Itachi Light Plasma 6 style",
         "EnabledByDefault": true,
-        "Id": "Itachi-Dark",
+        "Id": "Itachi-Light",
         "License": "MIT",
-        "Name": "Itachi Dark",
+        "Name": "Itachi Light",
         "Version": "1.1.0",
         "Website": "https://github.com/henrychea/itachi.nvim"
     },

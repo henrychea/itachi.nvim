@@ -1,0 +1,13 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "itachi.nvim"
+            }
+        ],
+        "Id": "Itachi-Susano",
+        "Name": "Itachi Susano",
+        "Version": "1.1.0",
+        "Website": "https://github.com/henrychea/itachi.nvim"
+    }
+}

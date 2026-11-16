@@ -20,8 +20,8 @@
     "customMessageText": "#2A2420",
     "customMessageLabel": "#C05030",
     "toolPendingBg": "#E0D8D0",
-    "toolSuccessBg": "#5A7A4A",
-    "toolErrorBg": "#8A1A2A",
+    "toolSuccessBg": "#e0e1d5",
+    "toolErrorBg": "#e9cbca",
     "toolTitle": "#2A2420",
     "toolOutput": "#6B5F58",
 
@@ -38,9 +38,9 @@
 
     "toolDiffAdded": "#5A7A4A",
     "toolDiffRemoved": "#B02035",
-    "toolDiffContext": "#9A9590",
+    "toolDiffContext": "#6B5F58",
 
-    "syntaxComment": "#9A9590",
+    "syntaxComment": "#6B5F58",
     "syntaxKeyword": "#7A5A6A",
     "syntaxFunction": "#5A6A7A",
     "syntaxVariable": "#2A2420",

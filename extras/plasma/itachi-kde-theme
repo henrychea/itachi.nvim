@@ -1,0 +1,132 @@
+#!/bin/sh
+set -eu
+
+dark=org.itachi.dark.desktop
+light=org.itachi.light.desktop
+
+usage() {
+  cat <<'EOF'
+Usage: itachi-kde-theme [dark|light|toggle|status|auto|auto-off|sync-gtk]
+
+  dark      apply the Itachi Dark global theme
+  light     apply the Itachi Light global theme
+  toggle    switch to the other Itachi global theme
+  status    show the current global theme and auto-switch state
+  auto      enable KDE day/night switching between Itachi Light and Dark
+  auto-off  disable automatic switching without changing the current theme
+  sync-gtk  match GTK 3/4 settings to the current Itachi global theme
+
+With no argument, toggle.
+EOF
+}
+
+current_theme() {
+  kreadconfig6 --file kdeglobals --group KDE --key LookAndFeelPackage 2>/dev/null || true
+}
+
+set_ini() {
+  file=$1
+  key=$2
+  value=$3
+
+  if grep -q "^$key=" "$file"; then
+    current_value=$(grep "^$key=" "$file" | head -n 1 | cut -d= -f2-)
+    if [ "$current_value" != "$value" ]; then
+      sed -i "s|^$key=.*|$key=$value|" "$file"
+    fi
+  else
+    sed -i "/^\[Settings\]/a $key=$value" "$file"
+  fi
+}
+
+sync_gtk() {
+  current=$(current_theme)
+  case $current in
+    "$dark")
+      gtk_theme=Itachi-Dark
+      prefer_dark=true
+      ;;
+    "$light")
+      gtk_theme=Itachi-Light
+      prefer_dark=false
+      ;;
+    *)
+      return 0
+      ;;
+  esac
+
+  config=${XDG_CONFIG_HOME:-$HOME/.config}
+  for version in 3.0 4.0; do
+    file=$config/gtk-$version/settings.ini
+    [ -f "$file" ] || continue
+    set_ini "$file" gtk-theme-name "$gtk_theme"
+    set_ini "$file" gtk-icon-theme-name Tela-manjaro
+    set_ini "$file" gtk-cursor-theme-name WhiteSur-cursors
+    set_ini "$file" gtk-application-prefer-dark-theme "$prefer_dark"
+  done
+
+  if command -v gsettings >/dev/null 2>&1; then
+    gsettings set org.gnome.desktop.interface gtk-theme "$gtk_theme" 2>/dev/null || true
+    gsettings set org.gnome.desktop.interface icon-theme Tela-manjaro 2>/dev/null || true
+    gsettings set org.gnome.desktop.interface cursor-theme WhiteSur-cursors 2>/dev/null || true
+    if [ "$prefer_dark" = true ]; then
+      gsettings set org.gnome.desktop.interface color-scheme prefer-dark 2>/dev/null || true
+    else
+      gsettings set org.gnome.desktop.interface color-scheme prefer-light 2>/dev/null || true
+    fi
+  fi
+}
+
+action=${1:-toggle}
+
+apply_wallpaper() {
+  wallpaper=${XDG_DATA_HOME:-$HOME/.local/share}/wallpapers/Itachi-Susano
+  if command -v plasma-apply-wallpaperimage >/dev/null 2>&1 && [ -d "$wallpaper" ]; then
+    plasma-apply-wallpaperimage "$wallpaper" >/dev/null 2>&1 || true
+  fi
+}
+
+case $action in
+  dark|light)
+    plasma-apply-lookandfeel --apply "org.itachi.$action.desktop"
+    sync_gtk
+    apply_wallpaper
+    ;;
+  toggle)
+    current=$(current_theme)
+    case $current in
+      "$dark") plasma-apply-lookandfeel --apply "$light" ;;
+      *) plasma-apply-lookandfeel --apply "$dark" ;;
+    esac
+    sync_gtk
+    apply_wallpaper
+    ;;
+  auto)
+    kwriteconfig6 --file kdeglobals --group KDE --key DefaultLightLookAndFeel "$light"
+    kwriteconfig6 --file kdeglobals --group KDE --key DefaultDarkLookAndFeel "$dark"
+    kwriteconfig6 --notify --file kdeglobals --group KDE --key AutomaticLookAndFeel --type bool true
+    sync_gtk
+    apply_wallpaper
+    echo "Automatic switching enabled: $light by day, $dark by night."
+    ;;
+  auto-off)
+    kwriteconfig6 --notify --file kdeglobals --group KDE --key AutomaticLookAndFeel --type bool false
+    echo "Automatic switching disabled."
+    ;;
+  sync-gtk)
+    sync_gtk
+    ;;
+  status)
+    current=$(current_theme)
+    auto=$(kreadconfig6 --file kdeglobals --group KDE --key AutomaticLookAndFeel 2>/dev/null || true)
+    printf 'Global theme: %s\n' "${current:-unknown}"
+    printf 'Automatic switching: %s\n' "${auto:-false}"
+    ;;
+  -h|--help|help)
+    usage
+    ;;
+  *)
+    usage >&2
+    exit 2
+    ;;
+esac

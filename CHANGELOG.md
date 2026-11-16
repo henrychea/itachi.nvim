@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- add KDE Plasma 6 extras: installable dark/light color schemes and matching Plasma styles
+- fix dark omp theme contrast: near-canvas tool backgrounds and brighter git-diff/syntax foregrounds
+- add a complete KDE Plasma 6 theme pack: dark/light color schemes, Plasma styles, global themes (Look-and-Feel), Tela-manjaro icons, WhiteSur cursors, ArchSimpleBlue splash, Itachi Susano wallpaper, GTK 3/4 sync, and an `itachi-kde-theme` helper for manual and automatic day/night switching
 - add GTK 3/GTK 4 extras: dark/light themes layered over Adwaita, plus libadwaita color overrides
 - extras driver can emit multi-file directory trees for theme packages
 

@@ -133,7 +133,7 @@ ForegroundPositive=90,122,74
 ForegroundVisited=138,90,106
 
 [General]
-ColorScheme=Itachi Light
+ColorScheme=ItachiLight
 Name=Itachi Light
 shadeSortColumn=true
 

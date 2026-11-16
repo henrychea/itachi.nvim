@@ -85,11 +85,13 @@ Generated extras include: Kitty, Alacritty, WezTerm, tmux, fzf, Ghostty, iTerm2,
 Xresources, Fish, btop, lazygit, delta, eza, foot, gitui, PrismJS, Discord,
 Slack, Yazi, Helix, Hyprland, Vim, and 20+ more.
 
-GTK 3/4 themes and KDE Plasma 6 color schemes/styles are generated as directory
+GTK 3/4 themes and the KDE Plasma 6 theme pack are generated as directory
 trees under `extras/gtk/` and `extras/plasma/`. Install the GTK themes to
-`~/.local/share/themes/`, the Plasma color schemes to
-`~/.local/share/color-schemes/`, and the Plasma styles to
-`~/.local/share/plasma/desktoptheme/`.
+`~/.local/share/themes/`. Install the Plasma pack with
+`sh extras/plasma/install.sh`; it adds dark/light color schemes, Plasma styles,
+global themes, GTK 3/4 sync, and the Itachi Susano wallpaper, plus an
+`itachi-kde-theme` helper for switching or enabling automatic day/night
+switching. See `extras/plasma/README.md`.
 
 ## VS Code
 
