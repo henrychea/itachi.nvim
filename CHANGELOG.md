@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.0 - 2026-11-16
 
 - fix dark omp theme contrast: near-canvas tool backgrounds and brighter git-diff/syntax foregrounds
 - add a complete KDE Plasma 6 theme pack: dark/light color schemes, Plasma styles, global themes (Look-and-Feel), Tela-manjaro icons, WhiteSur cursors, ArchSimpleBlue splash, Itachi Susano wallpaper, GTK 3/4 sync, and an `itachi-kde-theme` helper for manual and automatic day/night switching
