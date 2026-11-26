@@ -1,0 +1,41 @@
+{
+  "manifestVersion": 2,
+  "id": "itachi-theme",
+  "publisher": "henrychea",
+  "name": "Itachi Themes for Orca",
+  "version": "1.1.0",
+  "execution": "data",
+  "description": "Warm ash neutrals, crimson accents and pale orange selection.",
+  "license": "MIT",
+  "repository": "https://github.com/henrychea/itachi.nvim",
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "capabilities": [],
+  "contributes": {
+    "themes": [
+      {
+        "id": "itachi-dark",
+        "title": "Itachi Dark",
+        "path": "themes/itachi-dark.json"
+      },
+      {
+        "id": "itachi-light",
+        "title": "Itachi Light",
+        "path": "themes/itachi-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "itachi-dark",
+        "title": "Itachi Dark",
+        "path": "terminal/itachi-dark.json"
+      },
+      {
+        "id": "itachi-light",
+        "title": "Itachi Light",
+        "path": "terminal/itachi-light.json"
+      }
+    ]
+  }
+}

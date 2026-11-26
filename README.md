@@ -83,7 +83,13 @@ Terminal and tool extras are auto-generated from the palette. Regenerate them wi
 
 Generated extras include: Kitty, Alacritty, WezTerm, tmux, fzf, Ghostty, iTerm2,
 Xresources, Fish, btop, lazygit, delta, eza, foot, gitui, PrismJS, Discord,
-Slack, Yazi, Helix, Hyprland, Vim, and 20+ more.
+Slack, Yazi, Helix, Hyprland, Vim, Orca, Codex CLI, and 20+ more.
+
+Orca themes are generated as a data plugin under `extras/orca/`. Install it with
+`orca plugin install extras/orca` and pick Itachi Dark or Light under
+Settings → Appearance. Codex CLI reads the Sublime `.tmTheme` files from
+`extras/codex/`; copy them into `$CODEX_HOME/themes/` and set
+`theme = "itachi_dark"` in the `[tui]` table of `config.toml`.
 
 GTK 3/4 themes and the KDE Plasma 6 theme pack are generated as directory
 trees under `extras/gtk/` and `extras/plasma/`. Install the GTK themes to

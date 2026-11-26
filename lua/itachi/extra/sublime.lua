@@ -4,6 +4,7 @@ local M = {}
 
 --- @param colors ColorScheme
 function M.generate(colors)
+  colors = vim.deepcopy(colors)
   colors.error_bg = util.blend_bg(colors.error, 0.1)
   colors.warning_bg = util.blend_bg(colors.warning, 0.1)
   colors.info_bg = util.blend_bg(colors.info, 0.1)
