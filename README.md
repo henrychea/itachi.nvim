@@ -4,6 +4,8 @@ A dark Neovim colorscheme inspired by Itachi Uchiha from Naruto. Built with a
 black and crimson palette, warm ash neutrals, and pale orange selection accents
 for long coding sessions.
 
+**Website:** https://henrychea.github.io/itachi.nvim/ — live preview of every app mockup in dark and light.
+
 ## Features
 
 - Dark-only v1 palette optimized for readability

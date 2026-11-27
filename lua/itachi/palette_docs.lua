@@ -117,32 +117,29 @@ function M.generate_style(style)
   }, "\n")
 end
 
+local function style_data(style)
+  local colors = require("itachi.colors").setup({ style = style })
+  return {
+    style = style,
+    source = "lua/itachi/colors/" .. style .. ".lua",
+    core = core,
+    accents = accents,
+    semantic = semantic,
+    palette = require("itachi.colors." .. style),
+    terminal = colors.terminal,
+  }
+end
+
 function M.generate()
   local dark_md = M.generate_style("dark")
   local light_md = M.generate_style("light")
 
   Util.write("docs/palette.md", dark_md .. "\n\n---\n\n" .. light_md .. "\n")
 
-  local json = vim.json.encode({
-    dark = {
-      style = "dark",
-      source = "lua/itachi/colors/dark.lua",
-      core = core,
-      accents = accents,
-      semantic = semantic,
-      palette = require("itachi.colors.dark"),
-    },
-    light = {
-      style = "light",
-      source = "lua/itachi/colors/light.lua",
-      core = core,
-      accents = accents,
-      semantic = semantic,
-      palette = require("itachi.colors.light"),
-    },
-  })
+  local json = vim.json.encode({ dark = style_data("dark"), light = style_data("light") })
 
   Util.write("docs/palette.json", json .. "\n")
+  Util.write("site/palette.js", "window.ITACHI_PALETTE = " .. json .. ";\n")
 end
 
 return M

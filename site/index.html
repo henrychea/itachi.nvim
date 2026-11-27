@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Itachi Theme</title>
+<meta name="description" content="Live preview of the Itachi theme: warm ash neutrals, crimson accents, pale orange selection, for Neovim and 45+ tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Crect width='8' height='8' rx='2' fill='%23C1263D'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="desk" id="desk">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="mark" aria-hidden="true"><svg viewBox="-100 -100 200 200" fill="none" stroke="currentColor"><circle r="94" stroke-width="3"/><circle r="64" stroke-width="2" stroke-dasharray="2 6"/><circle r="14" fill="currentColor" stroke="none"/><g id="tomoe" fill="currentColor" stroke="none"><circle cx="0" cy="-46" r="9"/><path d="M-9 -46c-2 -14 10 -22 22 -20c-10 3 -12 12 -9 22z"/></g><use href="#tomoe" transform="rotate(120)"/><use href="#tomoe" transform="rotate(240)"/></svg></div>
+  <header class="bar" role="banner">
+    <div class="dots" role="tablist" aria-label="Workspaces" id="dots"></div>
+    <div class="title" id="title" aria-live="polite"></div>
+    <button class="chip" id="palBtn" aria-label="Open palette window (press p)" aria-haspopup="dialog">◧ <span class="lbl">Palette</span></button>
+    <button class="chip" id="launchBtn" aria-label="Open app launcher (press /)" aria-haspopup="dialog">⌕ <span class="lbl">Launcher</span></button>
+    <button class="chip" id="themeBtn" role="switch" aria-checked="true" aria-label="Dark theme"><span id="themeIcon" aria-hidden="true">●</span> <span id="themeLbl">Dark</span></button>
+    <span class="clock" id="clock" aria-hidden="true"></span>
+    <a class="chip" href="https://github.com/henrychea/itachi.nvim" aria-label="Itachi on GitHub">GitHub ↗</a>
+  </header>
+
+  <main class="stage" id="stage">
+    <div class="track" id="track">
+
+<section class="ws" data-app="nvim" data-title="Neovim" data-install="">
+  <div class="win main"><div class="body nv" role="group" aria-label="Neovim mockup">
+    <div class="tl"><span class="on">theme.lua</span><span>util.lua</span><span>palette_docs.lua</span><span>README.md</span></div>
+    <div class="nvrow">
+      <div class="tree"><div class="fg-or1 b">itachi.nvim</div><div class="fg-bl2">▾ lua</div><div class="fg-bl2">&nbsp;▾ itachi</div><div class="fg-bl2">&nbsp;&nbsp;▸ colors</div><div class="fg-bl2">&nbsp;&nbsp;▸ extra</div><div class="fg-bl2">&nbsp;&nbsp;▸ groups</div><div class="bgv">&nbsp;&nbsp; theme.lua</div><div>&nbsp;&nbsp; util.lua</div><div class="fg-ye">&nbsp;&nbsp; palette_docs.lua</div><div class="fg-bl2">▸ extras</div><div class="fg-bl2">▸ site</div><div class="fg-bl2">▸ tests</div><div class="fg-gr1">  README.md</div><div class="fg-dim">  AGENTS.md</div><div class="fg-com">  LICENSE</div></div>
+      <div class="nvmain">
+        <div class="split"><div class="buf" id="nvbuf"></div></div>
+        <div class="split"><div class="buf" id="nvbuf2"></div></div>
+        <div class="wk" aria-hidden="true"><div class="fg-or1 b">&lt;leader&gt;</div><div><b>f</b><span class="fg-dim">find files</span></div><div><b>g</b><span class="fg-dim">git</span></div><div><b>c</b><span class="fg-dim">code actions</span></div><div><b>s</b><span class="fg-dim">search</span></div><div><b>u</b><span class="fg-dim">toggle: colorscheme</span></div></div>
+      </div>
+    </div>
+    <div class="sl"><span class="mode">NORMAL</span><span class="fg-or1">⎇ main</span><span>theme.lua</span><span class="fg-gr1">+3</span><span class="fg-ye">~1</span><span class="fg-red1">-0</span><span class="sp"></span><span class="fg-red1">● 1</span><span class="fg-or">▲ 1</span><span class="fg-bl2">● 1</span><span class="fg-cy">◆ 1</span><span class="fg-dim">lua_ls</span><span class="fg-dim">utf-8</span><span class="bgv">12:24</span></div>
+    <div class="cmd">:colorscheme itachi</div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+<section class="ws" data-app="shell" data-title="Terminal · fish" data-install="eza/itachi_{s}.yml">
+  <div class="win main"><div class="body" role="group" aria-label="Terminal mockup">
+    <div class="log" data-fill="sh">
+<div><span class="fg-or1">~/itachi.nvim</span> <span class="fg-dim">on</span> <span class="fg-red b"> main</span> <span class="fg-red1">!2</span> <span class="fg-gr1">+1</span></div>
+<div><span class="fg-red b">❯</span> eza -l --git --icons</div>
+<div class="fg-dim">Permissions Size User   Date Modified Name</div>
+<div><span class="fg-ye">.rw-r--r--</span>  <span class="fg-gr1">2.4k</span> <span class="fg-ye">itachi</span>  <span class="fg-bl">26 Nov 17:06</span> <span class="fg-or1"> AGENTS.md</span></div>
+<div><span class="fg-ye">drwxr-xr-x</span>     <span class="fg-gr1">-</span> <span class="fg-ye">itachi</span>  <span class="fg-bl">26 Nov 17:06</span> <span class="fg-bl2 b"> extras</span></div>
+<div><span class="fg-ye">drwxr-xr-x</span>     <span class="fg-gr1">-</span> <span class="fg-ye">itachi</span>  <span class="fg-bl">26 Nov 17:06</span> <span class="fg-bl2 b"> lua</span></div>
+<div><span class="fg-ye">drwxr-xr-x</span>     <span class="fg-gr1">-</span> <span class="fg-ye">itachi</span>  <span class="fg-bl">27 Nov 13:23</span> <span class="fg-bl2 b"> site</span> <span class="fg-ye">N</span></div>
+<div><span class="fg-ye">.rw-r--r--</span>  <span class="fg-gr1">9.1k</span> <span class="fg-ye">itachi</span>  <span class="fg-bl">26 Nov 15:40</span> <span class="fg-or1"> README.md</span></div>
+<div><span class="fg-ye">.rwxr-xr-x</span>   <span class="fg-gr1">172</span> <span class="fg-ye">itachi</span>  <span class="fg-bl">29 Aug 15:32</span> <span class="fg-gr1"> generate_extras</span></div>
+<div><span class="fg-red b">❯</span> git status -sb</div>
+<div>## <span class="fg-gr1">main</span>...<span class="fg-red1">origin/main</span></div>
+<div> <span class="fg-red1">M</span> lua/itachi/palette_docs.lua</div>
+<div><span class="fg-gr1">A </span> site/index.html</div>
+<div><span class="fg-red1">??</span> site/palette.js</div>
+<div><span class="fg-red b">❯</span> git log --graph --oneline -n 8</div>
+<div><span class="fg-red1">*</span> <span class="fg-ye">1c3d667</span> <span class="fg-or1">(HEAD → main, origin/main)</span> Add Orca and Codex CLI extras</div>
+<div><span class="fg-red1">*</span> <span class="fg-ye">2e2ab57</span> Finalize 1.1.0 changelog</div>
+<div><span class="fg-red1">*</span> <span class="fg-ye">9714b09</span> Add Hyprland extra and fix extra color leaks</div>
+<div><span class="fg-red1">*</span> <span class="fg-ye">8624a52</span> Release 1.1.0</div>
+<div><span class="fg-red1">*</span> <span class="fg-ye">b9b6de5</span> Add KDE Plasma 6 theme pack and fix omp contrast</div>
+<div><span class="fg-red b">❯</span> ./scripts/palette</div>
+<div><span class="fg-gr1">✓</span> docs/palette.md <span class="fg-gr1">✓</span> docs/palette.json <span class="fg-gr1">✓</span> site/palette.js</div>
+<div><span class="fg-red b">❯</span> <span class="fg-com">echo "Susanoo"</span><span class="fg-dim">▌</span></div>
+    </div>
+    <div class="tmx"><span class="mode">0</span><span class="fg-or1">fish</span><span class="fg-dim">nvim</span><span class="fg-dim">btop</span><span style="flex:1"></span><span class="fg-dim">itachi</span><span class="fg-dim">Fri 13:24</span></div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+<section class="ws" data-app="lazygit" data-title="lazygit" data-install="lazygit/itachi_{s}.yml">
+  <div class="win main"><div class="body" role="group" aria-label="lazygit mockup">
+    <div class="lg">
+      <div class="lgc">
+        <div class="pn sm"><h4>1 Status</h4><div class="pc"><div class="fg-gr1">itachi.nvim → main</div></div></div>
+        <div class="pn on"><h4>2 Files</h4><div class="pc" id="lgf"></div></div>
+        <div class="pn"><h4>3 Branches</h4><div class="pc" id="lgb"></div></div>
+        <div class="pn"><h4>4 Commits</h4><div class="pc" id="lgc"></div></div>
+        <div class="pn sm"><h4>5 Stash</h4><div class="pc"><div class="fg-dim">0 stashes</div></div></div>
+      </div>
+      <div class="lgc"><div class="pn"><h4>Unstaged changes</h4><div class="pc" id="lgd"></div></div>
+      <div class="hint">Stage: <span class="fg-or1">space</span> · Commit: <span class="fg-or1">c</span> · Push: <span class="fg-or1">P</span> · Keybindings: <span class="fg-or1">?</span></div></div>
+    </div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+<section class="ws" data-app="btop" data-title="btop" data-install="btop/itachi_{s}.theme">
+  <div class="win main"><div class="body" role="group" aria-label="btop mockup">
+    <div class="bt">
+      <div class="box w"><h4>cpu</h4><div class="spark" data-spark="22,35,28,52,70,44,38,61,85,66,40,30,47,72,90,55,34,29,41,58,77,49,36,27,43,64,80,52,38,31,46,69,22,35,28,52,70,44,38,61,85,66,40,30,47,72,90,55,34,29,41,58,77,49,36,27,43,64,80,52,38,31,46,69"></div>
+        <div class="cores" id="cores"></div></div>
+      <div class="box"><h4>mem</h4><div class="meter">used <u style="--v:58%"></u><span>58%</span></div><div class="meter">avail <u style="--v:42%"></u><span>42%</span></div><div class="meter">cache <u style="--v:31%"></u><span>31%</span></div><div class="meter">swap <u style="--v:6%"></u><span>6%</span></div><div class="meter">disk / <u style="--v:71%"></u><span>71%</span></div></div>
+      <div class="box"><h4>net</h4><div class="spark" data-spark="10,14,30,22,60,44,18,26,52,70,34,20,12,18,44,28,64,40,22,30"></div><span class="fg-gr1">▼ 2.4 MiB/s</span> <span class="fg-red1">▲ 310 KiB/s</span></div>
+      <div class="box w"><h4>proc</h4><div class="clipx"><table class="pt" id="pt"></table></div></div>
+    </div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+<section class="ws" data-app="claude" data-title="Claude Code" data-install="claude_code/itachi_{s}.json">
+  <div class="win main"><div class="body" role="group" aria-label="Claude Code mockup">
+    <div class="log" data-fill="ai">
+      <div class="card"><span class="fg-or">✻</span> Welcome to <span class="b">Claude Code</span><br><span class="fg-dim">/help for help · cwd: ~/itachi.nvim</span></div>
+      <div class="um"><span class="fg-or b">&gt;</span> add a theme showcase site</div>
+      <div><span class="fg-or">●</span> Reading <span class="fg-dim">docs/palette.json</span></div>
+      <div><span class="fg-dim">  ⎿ Read 218 lines</span></div>
+      <div><span class="fg-or">●</span> <span class="b">Update</span>(site/style.css)</div>
+      <div><span class="fg-dim">  ⎿ Updated site/style.css with 12 additions and 3 removals</span></div>
+      <div class="dr">  <span class="fg-gut">12</span> <span class="fg-red1">-  --accent: #C1263D;</span>                       </div>
+      <div class="da">  <span class="fg-gut">12</span> <span class="fg-gr1">+  --accent: var(--red);</span>                      </div>
+      <div class="da">  <span class="fg-gut">13</span> <span class="fg-gr1">+  --accent-soft: var(--orange1);</span>             </div>
+      <div><span class="fg-or">●</span> <span class="b">Bash</span>(node --check site/app.js)</div>
+      <div><span class="fg-dim">  ⎿ </span><span class="fg-gr1">ok</span></div>
+      <div><span class="fg-or">●</span> Palette wired to CSS custom properties.</div>
+      <div><span class="fg-dim">  ☒ generate palette.js  ☒ build windows  ☐ verify in browser</span></div>
+      <div class="perm"><span class="fg-red b">Do you want to proceed?</span><br><span class="fg-or1">❯ 1. Yes</span> <span class="fg-dim">2. Yes, allow all edits</span> <span class="fg-dim">3. No</span></div>
+    </div>
+    <div class="pbox"><span class="fg-or b">&gt;</span> <span class="fg-com">Try "fix lint errors"</span></div>
+    <div class="fg-dim" style="padding:2px 14px 8px">  ? for shortcuts <span class="fg-ye">⚡ fast</span> <span class="fg-gr1">⏵⏵ accept edits on</span></div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+<section class="ws" data-app="codex" data-title="Codex CLI" data-install="codex/itachi_{s}.tmTheme">
+  <div class="win main"><div class="body codex" role="group" aria-label="Codex CLI mockup">
+    <div class="log" data-fill="ai">
+      <div class="card" style="border-color:var(--border-highlight)"><span class="b">&gt;_ OpenAI Codex</span> <span class="fg-dim">(v0.1)</span><br><span class="fg-dim">model:</span> gpt-5 <span class="fg-dim">/model to change</span><br><span class="fg-dim">directory:</span> ~/itachi.nvim</div>
+      <div><span class="fg-or b">›</span> explain palette_docs.lua</div>
+      <div class="fg-dim">• Explored · Read palette_docs.lua</div>
+      <div>• <span class="fg-or1">palette_docs.lua</span> renders palette tables and JSON from the style files.</div>
+<pre class="codeblk"><span class="k">local</span> <span class="t">M</span> <span class="o">=</span> {}
+<span class="k">function</span> <span class="t">M</span>.<span class="f">generate</span>()
+  <span class="k">local</span> json <span class="o">=</span> vim.json.<span class="f">encode</span>({ dark <span class="o">=</span> <span class="f">style_data</span>(<span class="s">"dark"</span>) })
+  Util.<span class="f">write</span>(<span class="s">"docs/palette.json"</span>, json)
+<span class="k">end</span> <span class="c">-- tmTheme scopes</span></pre>
+      <div class="fg-dim">• Ran ./scripts/palette</div>
+      <div class="fg-dim">  └ <span class="fg-gr1">3 files written</span></div>
+      <div><span class="fg-or b">›</span> now add the site output</div>
+      <div>• Edited <span class="fg-or1">lua/itachi/palette_docs.lua</span> <span class="fg-gr1">(+12</span> <span class="fg-red1">-4)</span></div>
+    </div>
+    <div class="pbox"><span class="fg-or b">›</span> <span class="fg-com">Ask Codex to do anything</span></div>
+    <div class="fg-dim" style="padding:2px 14px 8px">  ⏎ send · ⌃J newline · ⌃C quit · 100% context left</div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+<section class="ws" data-app="opencode" data-title="opencode" data-install="opencode/itachi_{s}.json">
+  <div class="win main"><div class="body oc" role="group" aria-label="opencode mockup">
+    <div class="ocs"><div class="b">Session</div><div class="fg-dim">Theme showcase</div><br><div class="b">Context</div><div class="fg-dim">38,402 tokens</div><div class="fg-dim">19% used · $0.42</div><br><div class="b">LSP</div><div class="fg-gr">● lua_ls</div><div class="fg-gr">● html</div><br><div class="b">Todo</div><div class="fg-gr1">☒ palette.js</div><div class="fg-gr1">☒ windows</div><div class="fg-ye">☐ polish</div><br><div class="b">Modified</div><div class="fg-gr">site/app.js <span class="fg-gr1">+212</span></div><div class="fg-gr">site/style.css <span class="fg-gr1">+160</span></div><div class="fg-gr">README.md <span class="fg-gr1">+3</span></div></div>
+    <div class="ocm">
+      <div class="log" data-fill="ai" style="padding:6px 10px">
+        <div class="ocin">make the clock tick every 30s</div>
+        <div class="ocmsg"><span class="fg-ye">⚙</span> <span class="fg-dim">edit</span> site/app.js
+<span class="fg-bl2">I added a 30s interval in </span><span class="fg-or1">tick()</span>.</div>
+        <div class="ocin">and the launcher on /</div>
+        <div class="ocmsg"><span class="fg-ye">⚙</span> <span class="fg-dim">edit</span> site/app.js
+<span class="fg-bl2">Added </span><span class="fg-or1">openLauncher()</span><span class="fg-bl2"> bound to </span><span class="fg-gr1">/</span>.</div>
+      </div>
+      <div class="ocin" style="margin-bottom:10px"><span class="fg-com">Ask anything…</span><br><span class="fg-bl b">Build</span> <span class="fg-dim">claude-opus</span></div>
+      <div class="fg-dim" style="padding:0 10px 8px">tab agents · ctrl+p commands · <span class="fg-or">esc</span> interrupt</div>
+    </div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+<section class="ws" data-app="orca" data-title="Orca" data-install="orca/orca-plugin.json">
+  <div class="win main"><div class="body or" role="group" aria-label="Orca app mockup">
+    <div class="ors"><div class="fg-dim" style="margin-bottom:6px">WORKTREES</div><div class="orw on">⎇ site-preview</div><div class="orw">⎇ hyprland-extra</div><div class="orw">⎇ plasma-pack</div><div class="orw">⎇ codex-extra</div><div class="orw">⎇ release-1.1.0</div><div class="orw fg-dim">+ New worktree</div><div class="fg-dim" style="margin:12px 0 6px">AGENTS</div><div class="fg-gr1">● claude</div><div class="fg-ye">● pi (running)</div><div class="fg-dim">○ codex</div></div>
+    <div class="orm">
+      <div class="tabs"><span class="tab on">claude</span><span class="tab">shell</span><span class="tab">browser</span></div>
+      <div class="log" data-fill="sh">
+<div><span class="fg-red b">❯</span> orca orchestration worker-start --agent pi</div>
+<div><span class="fg-gr1">✓</span> worker started <span class="fg-dim">(pi)</span></div>
+<div><span class="fg-or">●</span> task_67664a458b75 <span class="fg-ye">running</span></div>
+<div><span class="fg-or">●</span> task_fc3653ebc77a <span class="fg-gr1">done</span></div>
+<div class="fg-dim">Settings → Appearance → Itachi Dark</div>
+      </div>
+      <div style="padding:8px 14px"><span class="pbtn">Send</span></div>
+    </div>
+  </div></div>
+  <div class="col"></div>
+</section>
+
+    </div>
+  </main>
+
+  <div class="palwin" id="palwin" role="dialog" aria-label="Palette">
+    <div class="body">
+      <header><h2 id="palh">Palette</h2><button type="button" id="palClose" aria-label="Close palette">Esc ✕</button></header>
+      <div class="grid" id="grid"></div>
+    </div>
+  </div>
+
+  <div class="launch" id="launch" role="dialog" aria-modal="true" aria-label="App launcher">
+    <div class="fz">
+      <input id="lq" type="text" placeholder="Launch app…" aria-label="Filter apps" autocomplete="off" spellcheck="false">
+      <ul id="ll" role="listbox" aria-label="Apps"></ul>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="palette.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
