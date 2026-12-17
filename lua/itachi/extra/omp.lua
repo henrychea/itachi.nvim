@@ -5,6 +5,8 @@ local M = {}
 --- @param colors ColorScheme
 --- @return string
 function M.generate(colors)
+  colors = vim.deepcopy(colors)
+
   -- omp paints toolSuccessBg/toolErrorBg as full-block backgrounds, so they must
   -- stay near the canvas color; the saturated git colors are foreground-only.
   colors.tool_success_bg = util.blend_bg(colors.green1, 0.15)

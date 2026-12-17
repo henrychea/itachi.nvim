@@ -29,8 +29,10 @@ function M.generate(colors)
     query = colors.fg,
   }
 
-  for key, value in pairs(spec) do
-    table.insert(lines, string.format("  --color=%s:%s \\", key, value))
+  local keys = vim.tbl_keys(spec)
+  table.sort(keys)
+  for _, key in ipairs(keys) do
+    table.insert(lines, string.format("  --color=%s:%s \\", key, spec[key]))
   end
 
   table.insert(lines, '"')
