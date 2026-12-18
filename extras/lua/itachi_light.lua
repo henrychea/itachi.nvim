@@ -1,5 +1,6 @@
 local colors = {
   _name = "itachi_light",
+  _repo_url = "https://github.com/henrychea/itachi.nvim",
   _style = "light",
   bg = "#F5F0EB",
   bg_dark = "#EAE3DC",
@@ -1456,7 +1457,7 @@ local highlights = {
   },
   MiniJump = {
     bg = "#A06070",
-    fg = "#ffffff"
+    fg = "#FDF8F3"
   },
   MiniJump2dDim = "Comment",
   MiniJump2dSpot = {
@@ -1707,7 +1708,7 @@ local highlights = {
     fg = "#5A6A7A"
   },
   NeoTreeTabInactive = {
-    bg = "#bbb6b0",
+    bg = "#c0bab4",
     fg = "#9A9590"
   },
   NeoTreeTabSeparatorActive = {
@@ -1715,7 +1716,7 @@ local highlights = {
     fg = "#5A6A7A"
   },
   NeoTreeTabSeparatorInactive = {
-    bg = "#bbb6b0",
+    bg = "#c0bab4",
     fg = "#F5F0EB"
   },
   NeogitBranch = {

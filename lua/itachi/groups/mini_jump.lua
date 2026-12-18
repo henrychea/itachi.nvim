@@ -6,7 +6,7 @@ M.url = "https://github.com/echasnovski/mini.jump"
 function M.get(c)
   -- stylua: ignore
   return {
-    MiniJump             = { bg = c.magenta2, fg = "#ffffff" },
+    MiniJump             = { bg = c.magenta2, fg = c.white },
     MiniJump2dDim        = "Comment",
     MiniJump2dSpot       = { fg = c.magenta2, bold = true, nocombine = true },
     MiniJump2dSpotAhead  = { fg = c.hint, bg = c.bg_dark, nocombine = true },

@@ -57,35 +57,35 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>activeGuide</key>
-				<string>#363b54</string>
+				<string>${border}</string>
 				<key>background</key>
 				<string>${bg}</string>
 				<key>caret</key>
-				<string>#DBC08A</string>
+				<string>${yellow}</string>
 				<key>findHighlight</key>
-				<string>#ffa300</string>
+				<string>${orange}</string>
 				<key>findHighlightForeground</key>
-				<string>#000000</string>
+				<string>${black}</string>
 				<key>foreground</key>
 				<string>${fg}</string>
 				<key>guide</key>
-				<string>#4f4f5e40</string>
+				<string>${border}40</string>
 				<key>gutterForeground</key>
-				<string>#3b415caa</string>
+				<string>${fg_gutter}aa</string>
 				<key>inactiveSelection</key>
-				<string>#282833</string>
+				<string>${bg_highlight}</string>
 				<key>invisibles</key>
-				<string>#4f4f5e</string>
+				<string>${comment}</string>
 				<key>lineHighlight</key>
-				<string>#00000030</string>
+				<string>${black}30</string>
 				<key>selection</key>
-				<string>#9D599D40</string>
+				<string>${bg_visual}</string>
 				<key>selectionBorder</key>
-				<string>#9D599D</string>
+				<string>${magenta2}</string>
 				<key>shadow</key>
-				<string>#00000010</string>
+				<string>${black}10</string>
 				<key>stackGuide</key>
-				<string>#4f4f5e60</string>
+				<string>${border}60</string>
 				<key>tagsOptions</key>
 				<string>underline</string>
 			</dict>
@@ -168,7 +168,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#9aa5ce</string>
+				<string>${blue2}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -352,7 +352,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#ba3c97</string>
+				<string>${magenta2}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -385,7 +385,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#7DCFFF</string>
+				<string>${cyan}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -640,7 +640,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#fc7b7b</string>
+				<string>${red1}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -673,7 +673,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#9abdf5</string>
+				<string>${blue2}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1080,7 +1080,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#9abdf5</string>
+				<string>${blue2}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1091,7 +1091,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#9abdf5</string>
+				<string>${blue2}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1113,7 +1113,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#9aa5ce</string>
+				<string>${fg_dark}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1135,7 +1135,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#4E5579</string>
+				<string>${comment}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1161,7 +1161,7 @@ M.template = [[
 				<key>fontStyle</key>
 				<string>bold</string>
 				<key>foreground</key>
-				<string>#61bdf2</string>
+				<string>${blue2}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1187,7 +1187,7 @@ M.template = [[
 				<key>fontStyle</key>
 				<string>bold</string>
 				<key>foreground</key>
-				<string>#6d91de</string>
+				<string>${blue1}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1200,7 +1200,7 @@ M.template = [[
 				<key>fontStyle</key>
 				<string>bold</string>
 				<key>foreground</key>
-				<string>#9aa5ce</string>
+				<string>${fg_dark}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1213,7 +1213,7 @@ M.template = [[
 				<key>fontStyle</key>
 				<string>bold</string>
 				<key>foreground</key>
-				<string>#747ca1</string>
+				<string>${comment}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1274,7 +1274,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#4e5579</string>
+				<string>${comment}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1320,7 +1320,7 @@ M.template = [[
 				<key>fontStyle</key>
 				<string>bold</string>
 				<key>foreground</key>
-				<string>#444b6a</string>
+				<string>${fg_gutter}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1331,7 +1331,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#c0cefc</string>
+				<string>${fg_dark}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1353,7 +1353,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#ffdb69</string>
+				<string>${warning}</string>
 			</dict>
 		</dict>
 		<dict>
@@ -1375,7 +1375,7 @@ M.template = [[
 			<key>settings</key>
 			<dict>
 				<key>foreground</key>
-				<string>#b267e6</string>
+				<string>${purple}</string>
 			</dict>
 		</dict>
 		<dict>

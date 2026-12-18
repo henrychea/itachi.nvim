@@ -7,7 +7,7 @@ M.url = "https://github.com/nvim-neo-tree/neo-tree.nvim"
 ---@type itachi.HighlightsFn
 function M.get(c, opts)
   local dark = opts.styles.sidebars == "transparent" and c.none
-    or Util.blend(c.bg_sidebar, 0.8, "#000000")
+    or Util.blend(c.bg_sidebar, 0.8, c.black)
 
   return {
     NeoTreeDimText             = { fg = c.fg_gutter },

@@ -125,7 +125,7 @@ hi MiniIconsRed guibg=NONE guifg=#C1263D
 hi MiniIconsYellow guibg=NONE guifg=#C08A62
 hi MiniIndentscopePrefix gui=nocombine guibg=NONE
 hi MiniIndentscopeSymbol gui=nocombine guibg=NONE guifg=#8B5B54
-hi MiniJump guibg=#B5604F guifg=#ffffff
+hi MiniJump guibg=#B5604F guifg=#F3E8E2
 hi MiniJump2dSpot gui=bold,nocombine guibg=NONE guifg=#B5604F
 hi MiniJump2dSpotAhead gui=nocombine guibg=#07080B guifg=#A78472
 hi MiniJump2dSpotUnique gui=bold,nocombine guibg=NONE guifg=#C85A3B

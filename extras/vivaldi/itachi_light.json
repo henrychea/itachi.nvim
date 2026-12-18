@@ -21,6 +21,6 @@
    "simpleScrollbar": true,
    "transparencyTabBar": false,
    "transparencyTabs": false,
-   "url": "${_repo_url}",
+   "url": "https://github.com/henrychea/itachi.nvim",
    "version": 1
 }
